@@ -8,12 +8,12 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/bianca/Desktop/PAOO/Tema1/src/main.cpp" "CMakeFiles/salut.dir/src/main.cpp.o" "gcc" "CMakeFiles/salut.dir/src/main.cpp.o.d"
+  "/home/bianca/Desktop/PAOO/PAOO-lab/Tema1/src/main.cpp" "CMakeFiles/salut.dir/src/main.cpp.o" "gcc" "CMakeFiles/salut.dir/src/main.cpp.o.d"
   )
 
 # Targets to which this target links.
 set(CMAKE_TARGET_LINKED_INFO_FILES
-  "/home/bianca/Desktop/PAOO/Tema1/build/CMakeFiles/lib.dir/DependInfo.cmake"
+  "/home/bianca/Desktop/PAOO/PAOO-lab/Tema1/build/CMakeFiles/lib.dir/DependInfo.cmake"
   )
 
 # Fortran module output directory.

@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/bianca/Desktop/PAOO/Tema1/src/Masina.cpp" "CMakeFiles/lib.dir/src/Masina.cpp.o" "gcc" "CMakeFiles/lib.dir/src/Masina.cpp.o.d"
+  "/home/bianca/Desktop/PAOO/PAOO-lab/Tema1/src/Masina.cpp" "CMakeFiles/lib.dir/src/Masina.cpp.o" "gcc" "CMakeFiles/lib.dir/src/Masina.cpp.o.d"
   )
 
 # Targets to which this target links.

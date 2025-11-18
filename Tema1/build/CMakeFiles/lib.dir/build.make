@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/bianca/Desktop/PAOO/Tema1
+CMAKE_SOURCE_DIR = /home/bianca/Desktop/PAOO/PAOO-lab/Tema1
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/bianca/Desktop/PAOO/Tema1/build
+CMAKE_BINARY_DIR = /home/bianca/Desktop/PAOO/PAOO-lab/Tema1/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/lib.dir/depend.make
@@ -72,16 +72,16 @@ include CMakeFiles/lib.dir/flags.make
 CMakeFiles/lib.dir/src/Masina.cpp.o: CMakeFiles/lib.dir/flags.make
 CMakeFiles/lib.dir/src/Masina.cpp.o: ../src/Masina.cpp
 CMakeFiles/lib.dir/src/Masina.cpp.o: CMakeFiles/lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/bianca/Desktop/PAOO/Tema1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/lib.dir/src/Masina.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lib.dir/src/Masina.cpp.o -MF CMakeFiles/lib.dir/src/Masina.cpp.o.d -o CMakeFiles/lib.dir/src/Masina.cpp.o -c /home/bianca/Desktop/PAOO/Tema1/src/Masina.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/bianca/Desktop/PAOO/PAOO-lab/Tema1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/lib.dir/src/Masina.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lib.dir/src/Masina.cpp.o -MF CMakeFiles/lib.dir/src/Masina.cpp.o.d -o CMakeFiles/lib.dir/src/Masina.cpp.o -c /home/bianca/Desktop/PAOO/PAOO-lab/Tema1/src/Masina.cpp
 
 CMakeFiles/lib.dir/src/Masina.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/lib.dir/src/Masina.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/bianca/Desktop/PAOO/Tema1/src/Masina.cpp > CMakeFiles/lib.dir/src/Masina.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/bianca/Desktop/PAOO/PAOO-lab/Tema1/src/Masina.cpp > CMakeFiles/lib.dir/src/Masina.cpp.i
 
 CMakeFiles/lib.dir/src/Masina.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/lib.dir/src/Masina.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/bianca/Desktop/PAOO/Tema1/src/Masina.cpp -o CMakeFiles/lib.dir/src/Masina.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/bianca/Desktop/PAOO/PAOO-lab/Tema1/src/Masina.cpp -o CMakeFiles/lib.dir/src/Masina.cpp.s
 
 # Object files for target lib
 lib_OBJECTS = \
@@ -93,7 +93,7 @@ lib_EXTERNAL_OBJECTS =
 liblib.a: CMakeFiles/lib.dir/src/Masina.cpp.o
 liblib.a: CMakeFiles/lib.dir/build.make
 liblib.a: CMakeFiles/lib.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/bianca/Desktop/PAOO/Tema1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library liblib.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/bianca/Desktop/PAOO/PAOO-lab/Tema1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library liblib.a"
 	$(CMAKE_COMMAND) -P CMakeFiles/lib.dir/cmake_clean_target.cmake
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/lib.dir/link.txt --verbose=$(VERBOSE)
 
@@ -106,6 +106,6 @@ CMakeFiles/lib.dir/clean:
 .PHONY : CMakeFiles/lib.dir/clean
 
 CMakeFiles/lib.dir/depend:
-	cd /home/bianca/Desktop/PAOO/Tema1/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/bianca/Desktop/PAOO/Tema1 /home/bianca/Desktop/PAOO/Tema1 /home/bianca/Desktop/PAOO/Tema1/build /home/bianca/Desktop/PAOO/Tema1/build /home/bianca/Desktop/PAOO/Tema1/build/CMakeFiles/lib.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/bianca/Desktop/PAOO/PAOO-lab/Tema1/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/bianca/Desktop/PAOO/PAOO-lab/Tema1 /home/bianca/Desktop/PAOO/PAOO-lab/Tema1 /home/bianca/Desktop/PAOO/PAOO-lab/Tema1/build /home/bianca/Desktop/PAOO/PAOO-lab/Tema1/build /home/bianca/Desktop/PAOO/PAOO-lab/Tema1/build/CMakeFiles/lib.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/lib.dir/depend
 

@@ -18,9 +18,9 @@ int main(){
     Russell.afiseazaMasina();
 
     std::cout<<"Testam transferul(Move)"<<std::endl;
-    Masina Verstappen(1);
+    //Masina Verstappen(1);
     //Masina Verstappen = creeazaMasinaTest(1);
-    Verstappen.afiseazaMasina();
+    //Verstappen.afiseazaMasina();
 
     std::cout << "Transfer fortat de la echipa B"<<std::endl;
     Masina McLaren(10);

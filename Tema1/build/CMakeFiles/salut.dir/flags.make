@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/home/bianca/Desktop/PAOO/Tema1/src
+CXX_INCLUDES = -I/home/bianca/Desktop/PAOO/PAOO-lab/Tema1/src
 
 CXX_FLAGS = -std=c++14
 

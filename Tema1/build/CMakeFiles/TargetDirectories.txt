@@ -1,4 +1,4 @@
-/home/bianca/Desktop/PAOO/Tema1/build/CMakeFiles/lib.dir
-/home/bianca/Desktop/PAOO/Tema1/build/CMakeFiles/salut.dir
-/home/bianca/Desktop/PAOO/Tema1/build/CMakeFiles/edit_cache.dir
-/home/bianca/Desktop/PAOO/Tema1/build/CMakeFiles/rebuild_cache.dir
+/home/bianca/Desktop/PAOO/PAOO-lab/Tema1/build/CMakeFiles/lib.dir
+/home/bianca/Desktop/PAOO/PAOO-lab/Tema1/build/CMakeFiles/salut.dir
+/home/bianca/Desktop/PAOO/PAOO-lab/Tema1/build/CMakeFiles/edit_cache.dir
+/home/bianca/Desktop/PAOO/PAOO-lab/Tema1/build/CMakeFiles/rebuild_cache.dir
