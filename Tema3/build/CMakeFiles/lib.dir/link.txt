@@ -1,0 +1,2 @@
+/usr/bin/ar qc liblib.a CMakeFiles/lib.dir/src/Masina.cpp.o CMakeFiles/lib.dir/src/Circuit.cpp.o CMakeFiles/lib.dir/src/Radio.cpp.o
+/usr/bin/ranlib liblib.a
